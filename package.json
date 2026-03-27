@@ -1,0 +1,45 @@
+{
+  "name": "async-processing-api",
+  "version": "1.0.0",
+  "description": "API para processamento assíncrono em massa com BullMQ, Redis e webhooks mockados.",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "dev:worker": "tsx watch src/worker.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "start:worker": "node dist/worker.js",
+    "lint": "tsc --noEmit",
+    "seed": "tsx scripts/seed.ts"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "bullmq",
+    "redis",
+    "queue",
+    "webhook",
+    "typescript"
+  ],
+  "author": "OpenAI",
+  "license": "MIT",
+  "dependencies": {
+    "bullmq": "^5.10.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "ioredis": "^5.4.1",
+    "nanoid": "^5.0.7",
+    "pino": "^9.3.2",
+    "pino-http": "^10.3.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
